@@ -1,0 +1,73 @@
+/* Partner Portal Manager – Admin Styles */
+
+.ppm-admin-wrap { max-width: 1200px; }
+
+.ppm-admin-stats {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+
+.ppm-admin-stat-card {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 180px;
+  box-shadow: 0 1px 3px rgba(0,0,0,.06);
+}
+
+.ppm-admin-stat-card__icon {
+  font-size: 28px;
+  color: #4f46e5;
+}
+
+.ppm-admin-stat-card__value {
+  display: block;
+  font-size: 26px;
+  font-weight: 800;
+  color: #1e293b;
+  line-height: 1;
+}
+
+.ppm-admin-stat-card__label {
+  display: block;
+  font-size: 12px;
+  color: #64748b;
+  margin-top: 3px;
+  font-weight: 600;
+}
+
+.ppm-admin-filters {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin: 12px 0;
+  flex-wrap: wrap;
+}
+
+.ppm-admin-filters select,
+.ppm-admin-filters input[type="search"],
+.ppm-admin-filters input[type="text"] {
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  padding: 6px 10px;
+  font-size: 13px;
+}
+
+/* Assign dropdown */
+.ppm-js-assign-owner {
+  font-size: 12px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  padding: 4px 8px;
+  cursor: pointer;
+}
+
+/* Settings page */
+.ppm-admin-settings .form-table th { width: 240px; }
+.ppm-admin-settings h2.title { border-top: 1px solid #e2e8f0; padding-top: 20px; margin-top: 30px; }
